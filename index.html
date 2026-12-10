@@ -308,8 +308,8 @@ const CONTENT={
  name:"EDDY GAEL",                       // PROVISIONAL
  whatsapp:"573122732594",                  // PROVISIONAL: código país + número
  email:"hola@tudominio.com",               // PROVISIONAL
- instagram:"https://instagram.com/",       // PROVISIONAL
- youtube:"https://youtube.com/",           // PROVISIONAL
+ instagram:"https://www.instagram.com/eddygael1?utm_source=ig_web_button_share_sheet&hvrq=ZDNlZDc0MzIxNw==",       // PROVISIONAL
+ youtube:"https://www.youtube.com/@eddygael2041",           // PROVISIONAL
  hero:{video:"./video-musico2.mp4",poster:""},                // ruta a tu video (mp4/webm) y portada
  ambientAudio:"./cancion-artista1.mp3"  ,                          // ruta a tu audio de ambiente; vacío = pad sintético provisional
  artist:{photo:"./portada.jpeg",fields:[
@@ -328,7 +328,7 @@ const CONTENT={
  
 gallery:[
   ["En vivo",300,"./musico1.jpeg"],
-  ["Sesión",220,"./musico2.jpg"],
+  ["Sesión",220,"./musico5.jpeg"],
   ["Retrato artístico",360,"./musico8.jpg.jpeg"],
   ["Ensayo",240,"./musico4.jpeg"],
   ["Evento",280,"./musico7.jpeg"],
@@ -365,7 +365,7 @@ $('#gal').innerHTML=CONTENT.gallery.map(([t,h,img])=>`
   </div>
 `).join('');
 
-const L=[["WHATSAPP",wa('Hola, quiero cotizar música en vivo.')],["https://www.instagram.com/eddygael1?utm_source=ig_web_button_share_sheet&hvrq=ZDNlZDc0MzIxNw==",CONTENT.instagram],["https://www.youtube.com/@eddygael2041",CONTENT.youtube],["CORREO","mailto:"+CONTENT.email]];
+const L=[["WHATSAPP",wa('Hola, quiero cotizar música en vivo.')],["INSTAGRAM",CONTENT.instagram],["YOUTUBE",CONTENT.youtube],["CORREO","mailto:"+CONTENT.email]];
 $('#links').innerHTML=L.map(([k,u],i)=>`<a ${i==0?'class="btn solid"':''} href="${u}" target="_blank" rel="noopener">${k}</a>`).join('')+'<span class="muted">MEDELLÍN, COLOMBIA</span>';
 $('#flinks').innerHTML=L.slice(1).map(([k,u])=>`<a href="${u}" target="_blank" rel="noopener" style="margin-right:1rem">${k}</a>`).join('');
 /* ===== formulario → WhatsApp ===== */
